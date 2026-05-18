@@ -1,0 +1,199 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <!-- Vibrant teal-to-ocean gradient for body -->
+    <radialGradient id="bodyMain" cx="45%" cy="38%" r="55%">
+      <stop offset="0%" stop-color="#2EE8A5"/>
+      <stop offset="100%" stop-color="#0B8A6E"/>
+    </radialGradient>
+
+    <!-- Lighter belly -->
+    <radialGradient id="belly" cx="50%" cy="65%" r="45%">
+      <stop offset="0%" stop-color="#A8FFD8" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#A8FFD8" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Background: deep dark -->
+    <radialGradient id="bg" cx="45%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#121B2E"/>
+      <stop offset="100%" stop-color="#060A14"/>
+    </radialGradient>
+
+    <!-- Eye white gradient -->
+    <radialGradient id="eyeW" cx="40%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E0E0E0"/>
+    </radialGradient>
+
+    <!-- Golden accent gradient -->
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFD86E"/>
+      <stop offset="100%" stop-color="#FFAA22"/>
+    </linearGradient>
+
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="softShadow">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#000000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <!-- === BACKGROUND === -->
+  <circle cx="256" cy="256" r="256" fill="url(#bg)"/>
+
+  <!-- Coin ring (gold, like Bitcoin's iconic ring) -->
+  <circle cx="256" cy="256" r="242" fill="none" stroke="url(#gold)" stroke-width="5" opacity="0.5"/>
+  <circle cx="256" cy="256" r="234" fill="none" stroke="url(#gold)" stroke-width="2" opacity="0.2"/>
+
+  <!-- === TASSELS BEHIND HEAD (wild mane fringe, the wobbegong signature) === -->
+  <!-- These go BEHIND the face, spreading outward like a crazy mane -->
+
+  <!-- Top tassels -->
+  <path d="M 180 135 Q 160 90 140 60" stroke="#0B8A6E" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <path d="M 140 60 Q 135 45 125 35" stroke="#0B8A6E" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <path d="M 140 60 Q 148 48 142 32" stroke="#088060" stroke-width="3" stroke-linecap="round" fill="none"/>
+
+  <path d="M 210 120 Q 200 75 185 45" stroke="#0B8A6E" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <path d="M 185 45 Q 178 28 170 18" stroke="#0B8A6E" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <path d="M 185 45 Q 192 30 188 15" stroke="#088060" stroke-width="3" stroke-linecap="round" fill="none"/>
+
+  <path d="M 250 112 Q 248 65 240 35" stroke="#0B8A6E" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <path d="M 240 35 Q 235 18 228 8" stroke="#0B8A6E" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <path d="M 240 35 Q 248 20 245 5" stroke="#088060" stroke-width="3" stroke-linecap="round" fill="none"/>
+
+  <path d="M 290 115 Q 295 68 300 38" stroke="#0B8A6E" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <path d="M 300 38 Q 305 22 312 10" stroke="#0B8A6E" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <path d="M 300 38 Q 292 22 295 8" stroke="#088060" stroke-width="3" stroke-linecap="round" fill="none"/>
+
+  <path d="M 328 125 Q 345 80 358 48" stroke="#0B8A6E" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <path d="M 358 48 Q 365 32 375 22" stroke="#0B8A6E" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <path d="M 358 48 Q 352 32 360 18" stroke="#088060" stroke-width="3" stroke-linecap="round" fill="none"/>
+
+  <!-- Left side tassels -->
+  <path d="M 148 165 Q 100 150 65 138" stroke="#0B8A6E" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <path d="M 65 138 Q 48 132 35 125" stroke="#0B8A6E" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <path d="M 65 138 Q 52 145 38 140" stroke="#088060" stroke-width="3" stroke-linecap="round" fill="none"/>
+
+  <path d="M 140 195 Q 88 188 50 178" stroke="#0B8A6E" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <path d="M 50 178 Q 32 172 20 165" stroke="#0B8A6E" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <path d="M 50 178 Q 38 185 22 180" stroke="#088060" stroke-width="3" stroke-linecap="round" fill="none"/>
+
+  <path d="M 138 228 Q 85 230 48 225" stroke="#0B8A6E" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <path d="M 48 225 Q 30 222 18 215" stroke="#0B8A6E" stroke-width="4" stroke-linecap="round" fill="none"/>
+
+  <!-- Right side tassels -->
+  <path d="M 365 160 Q 412 145 448 135" stroke="#0B8A6E" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <path d="M 448 135 Q 465 128 478 120" stroke="#0B8A6E" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <path d="M 448 135 Q 462 142 475 138" stroke="#088060" stroke-width="3" stroke-linecap="round" fill="none"/>
+
+  <path d="M 372 192 Q 425 185 462 175" stroke="#0B8A6E" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <path d="M 462 175 Q 478 170 492 162" stroke="#0B8A6E" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <path d="M 462 175 Q 475 182 490 178" stroke="#088060" stroke-width="3" stroke-linecap="round" fill="none"/>
+
+  <path d="M 374 225 Q 428 228 465 222" stroke="#0B8A6E" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <path d="M 465 222 Q 482 218 495 212" stroke="#0B8A6E" stroke-width="4" stroke-linecap="round" fill="none"/>
+
+  <!-- === MAIN FACE (big, round, front-facing) === -->
+  <!-- Head: wide, flat, slightly squished circle -->
+  <ellipse cx="256" cy="230" rx="135" ry="115" fill="url(#bodyMain)" filter="url(#softShadow)"/>
+
+  <!-- Belly/chin lighter area -->
+  <ellipse cx="256" cy="270" rx="95" ry="65" fill="url(#belly)"/>
+
+  <!-- Wobbegong spots/pattern (subtle, not busy) -->
+  <circle cx="195" cy="195" r="15" fill="#088060" opacity="0.3"/>
+  <circle cx="320" cy="200" r="12" fill="#088060" opacity="0.3"/>
+  <circle cx="256" cy="170" r="10" fill="#088060" opacity="0.25"/>
+  <circle cx="210" cy="250" r="8" fill="#088060" opacity="0.2"/>
+  <circle cx="305" cy="255" r="9" fill="#088060" opacity="0.2"/>
+  <!-- Golden spots (wobbegong-style ocelli) -->
+  <circle cx="230" cy="210" r="6" fill="#FFD86E" opacity="0.2"/>
+  <circle cx="285" cy="215" r="5" fill="#FFD86E" opacity="0.2"/>
+  <circle cx="256" cy="290" r="7" fill="#FFD86E" opacity="0.15"/>
+
+  <!-- === EYES (HUGE, derpy, googly — the main attraction) === -->
+
+  <!-- Left eye (slightly higher, tilted) -->
+  <ellipse cx="200" cy="200" rx="52" ry="56" fill="url(#eyeW)" stroke="#0A0A14" stroke-width="3.5"/>
+  <!-- Pupil (looking up-left, big and round) -->
+  <circle cx="188" cy="192" r="24" fill="#0A0A14"/>
+  <!-- Iris ring -->
+  <circle cx="188" cy="192" r="24" fill="none" stroke="#1A3A2A" stroke-width="2" opacity="0.3"/>
+  <!-- Big shine -->
+  <circle cx="178" cy="182" r="10" fill="white" opacity="0.95"/>
+  <!-- Small shine -->
+  <circle cx="196" cy="200" r="5" fill="white" opacity="0.6"/>
+
+  <!-- Right eye (slightly lower, different pupil direction = DERPY) -->
+  <ellipse cx="316" cy="208" rx="50" ry="54" fill="url(#eyeW)" stroke="#0A0A14" stroke-width="3.5"/>
+  <!-- Pupil (looking down-right = mismatched with left eye) -->
+  <circle cx="328" cy="216" r="22" fill="#0A0A14"/>
+  <!-- Iris ring -->
+  <circle cx="328" cy="216" r="22" fill="none" stroke="#1A3A2A" stroke-width="2" opacity="0.3"/>
+  <!-- Big shine -->
+  <circle cx="320" cy="206" r="9" fill="white" opacity="0.95"/>
+  <!-- Small shine -->
+  <circle cx="336" cy="222" r="4.5" fill="white" opacity="0.6"/>
+
+  <!-- Raised bumps above eyes (wobbegong tubercles) -->
+  <circle cx="190" cy="158" r="5" fill="#22B888" opacity="0.6"/>
+  <circle cx="204" cy="152" r="4" fill="#22B888" opacity="0.5"/>
+  <circle cx="310" cy="165" r="5" fill="#22B888" opacity="0.6"/>
+  <circle cx="324" cy="160" r="4" fill="#22B888" opacity="0.5"/>
+
+  <!-- === MOUTH (huge dumb grin, wide) === -->
+  <!-- Main smile curve -->
+  <path d="M 155 285 Q 200 340 256 345 Q 312 340 358 285" fill="none" stroke="#064A3A" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Inside mouth (dark) -->
+  <path d="M 170 290 Q 210 335 256 338 Q 302 335 342 290" fill="#042820" opacity="0.7"/>
+
+  <!-- Tongue -->
+  <ellipse cx="268" cy="318" rx="30" ry="15" fill="#FF6B8A" opacity="0.7"/>
+
+  <!-- Teeth (jagged, silly) -->
+  <path d="M 175 288 L 183 302 L 191 288" fill="white" opacity="0.9"/>
+  <path d="M 198 290 L 206 306 L 214 290" fill="white" opacity="0.9"/>
+  <path d="M 222 291 L 228 308 L 236 292" fill="white" opacity="0.9"/>
+  <path d="M 275 292 L 282 308 L 290 291" fill="white" opacity="0.9"/>
+  <path d="M 298 290 L 306 306 L 314 290" fill="white" opacity="0.9"/>
+  <path d="M 322 288 L 330 302 L 338 288" fill="white" opacity="0.9"/>
+
+  <!-- === CHIN BEARD TASSELS (dangling below mouth, goofy) === -->
+  <path d="M 200 340 Q 195 375 185 405" stroke="#0B8A6E" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <path d="M 185 405 Q 180 418 172 428" stroke="#0B8A6E" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+  <path d="M 185 405 Q 190 420 188 432" stroke="#088060" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+
+  <path d="M 228 345 Q 225 382 220 415" stroke="#0B8A6E" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <path d="M 220 415 Q 215 430 208 440" stroke="#0B8A6E" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+  <path d="M 220 415 Q 226 432 222 445" stroke="#088060" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+
+  <path d="M 256 348 Q 254 388 256 420" stroke="#0B8A6E" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <path d="M 256 420 Q 252 438 248 450" stroke="#0B8A6E" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+  <path d="M 256 420 Q 262 438 265 448" stroke="#088060" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+
+  <path d="M 284 345 Q 288 382 292 415" stroke="#0B8A6E" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <path d="M 292 415 Q 298 430 305 440" stroke="#0B8A6E" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+  <path d="M 292 415 Q 286 432 290 445" stroke="#088060" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+
+  <path d="M 312 340 Q 318 375 328 405" stroke="#0B8A6E" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <path d="M 328 405 Q 335 418 342 428" stroke="#0B8A6E" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+  <path d="M 328 405 Q 322 420 325 432" stroke="#088060" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+
+  <!-- Cheek blush -->
+  <ellipse cx="160" cy="270" rx="22" ry="14" fill="#FF6B8A" opacity="0.18"/>
+  <ellipse cx="355" cy="275" rx="20" ry="13" fill="#FF6B8A" opacity="0.18"/>
+
+  <!-- Tiny bubbles from mouth -->
+  <circle cx="370" cy="310" r="8" fill="none" stroke="#2EE8A5" stroke-width="1.5" opacity="0.35" filter="url(#glow)"/>
+  <circle cx="392" cy="285" r="5" fill="none" stroke="#2EE8A5" stroke-width="1.2" opacity="0.25" filter="url(#glow)"/>
+  <circle cx="382" cy="265" r="3.5" fill="none" stroke="#2EE8A5" stroke-width="1" opacity="0.2"/>
+
+  <!-- $WOBBLE text -->
+  <text x="256" y="495" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="32" fill="url(#gold)" letter-spacing="5">$WOBBLE</text>
+</svg>
